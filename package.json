@@ -1,0 +1,19 @@
+{
+  "name": "tienda-videojuegos",
+  "version": "1.0.0",
+  "description": "Login + CRUD de productos - Tienda de videojuegos",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.22.5",
+    "nodemon": "^3.1.14"
+  }
+}
